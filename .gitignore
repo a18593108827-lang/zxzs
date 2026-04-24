@@ -1,0 +1,8 @@
+.idea/
+.cursor/
+
+**/target/
+**/dist/
+**/node_modules/
+
+.env
